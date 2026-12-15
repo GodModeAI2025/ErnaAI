@@ -258,3 +258,7 @@ npm start -- --help                     # Startoptionen anzeigen
 Die Tests prüfen unter anderem Dateischreibvorgänge, Datenschutzfreigaben, Fristenduplikate, Datumserkennung, Kontextgrenzen, Wiederholungen, Abbruch und Tastaturbedienung. Die Claude-Aufrufe werden in Tests durch Mocks ersetzt. **Ein erfolgreicher Testlauf bestätigt keinen Live-Aufruf gegen die Anthropic API; solche Aufrufe wurden für die Implementierungsprüfung nicht ausgeführt.**
 
 Die vollständige Bauspezifikation steht in [CLAUDE.md](CLAUDE.md).
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Der eigene Quellcode steht unter der [MIT-Lizenz](LICENSE). Die Lizenz umfasst keine Mandantendaten.
